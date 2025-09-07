@@ -2,7 +2,7 @@
 
 An AI-powered course recommendation system that provides personalized course suggestions based on user queries. The system supports multilingual queries and uses hybrid search (vector + keyword) to find the most relevant courses.
 
-## 🚀 Features
+## Features
 
 - **Multilingual Support**: Supports Hindi, Tamil, Telugu, Kannada, Malayalam, and English
 - **Intelligent Query Processing**: Extracts structured information from natural language queries
@@ -10,7 +10,7 @@ An AI-powered course recommendation system that provides personalized course sug
 - **Language Filtering**: Automatically filters courses based on user's language preferences
 - **RESTful API**: Simple FastAPI endpoint for easy integration
 
-## 🏗️ System Architecture
+## System Architecture
 
 ### Core Components
 
@@ -25,7 +25,7 @@ An AI-powered course recommendation system that provides personalized course sug
 User Query → Information Extraction → Language Processing → Database Search → Context Formatting → AI Response
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── app.py                 # FastAPI application
@@ -39,7 +39,7 @@ User Query → Information Extraction → Language Processing → Database Searc
 └── README.md             # This file
 ```
 
-## 🛠️ Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 
@@ -103,7 +103,7 @@ The API will be available at `http://localhost:8000`
 - `"Do you have any courses in Tamil?"`
 - `"I am a recent high school graduate, are there any opportunities for me?"`
 
-## 🧠 Technical Approach
+## Technical Approach
 
 ### 1. Query Processing Pipeline
 
@@ -139,7 +139,7 @@ Uses RAG (Retrieval Augmented Generation) with context-aware prompting:
 - Generates response in the same language as user query
 - Provides only information from the knowledge base
 
-## 🎯 Key Design Decisions
+## Key Design Decisions
 
 ### 1. **Modular Architecture**
 - Separated concerns into distinct modules
@@ -157,7 +157,7 @@ Uses RAG (Retrieval Augmented Generation) with context-aware prompting:
 - Configurable penalty weights for fine-tuning
 
 
-## 🔍 Language Support
+## Language Support
 
 | Language | Code |
 |----------|------|
@@ -169,14 +169,14 @@ Uses RAG (Retrieval Augmented Generation) with context-aware prompting:
 | Malayalam| 11   | 
 
 
-## 📊 Performance Considerations
+## Performance Considerations
 
 - **Vector Search**: Uses efficient MongoDB Atlas Vector Search with optimized indexes
 - **Embedding Model**: Lightweight `embeddinggemma-300m` for fast inference
 - **Caching**: MongoDB connection pooling for reduced latency
 - **Batch Processing**: Efficient document retrieval and formatting
 
-## 🛡️ Security
+## Security
 
 - Environment variables are stored in .env file
 
@@ -186,4 +186,4 @@ Uses RAG (Retrieval Augmented Generation) with context-aware prompting:
 
 ---
 
-**Built with ❤️ using FastAPI, LangChain, MongoDB Atlas, and Google AI**
+**Built with using FastAPI, LangChain, MongoDB Atlas, and Google AI**
