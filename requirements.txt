@@ -1,0 +1,12 @@
+pandas
+pymongo
+langchain-core
+langchain-huggingface
+langchain-community
+langchain-mongodb
+langchain-google-genai
+huggingface-hub
+fastapi
+uvicorn
+pydantic
+python-dotenv

@@ -1,0 +1,5 @@
+.env
+__pycache__/*
+career_guide/*
+src/__pycache__/*
+prototype.py
